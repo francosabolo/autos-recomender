@@ -214,17 +214,8 @@ export function Card({ listing, showBoardBadge, onSave, onContact, onDiscard, on
       </div>
 
       {/* Actions */}
-      {(onSave || onContact || onDiscard || onAskAdvisor || onChecklist) && (
+      {(onSave || onContact || onDiscard || onAskAdvisor) && (
         <div className="card-actions">
-          {onChecklist && (
-            <button
-              className="btn btn-yellow btn-sm"
-              onClick={onChecklist}
-              title="Checklist antes de ir a verlo"
-            >
-              📋 Ir a verlo
-            </button>
-          )}
           {onContact && effectiveStatus !== 'contacted' && (
             <button className="btn btn-primary btn-sm" onClick={handleContact}>Contactar</button>
           )}
@@ -233,16 +224,21 @@ export function Card({ listing, showBoardBadge, onSave, onContact, onDiscard, on
           )}
           {onAskAdvisor && (
             <button
-              className="btn btn-text btn-sm"
+              className="btn btn-advisor btn-sm"
               onClick={onAskAdvisor}
               title="Preguntarle al asesor sobre este auto"
-              style={{ fontWeight: 700, color: 'var(--primary)' }}
             >
-              ✦ Asesor
+              ✦ Asesor IA
             </button>
           )}
           {onDiscard && effectiveStatus !== 'discarded' && (
-            <button className="btn btn-text btn-sm" style={{ marginLeft: 'auto', color: 'var(--ash)' }} onClick={handleDiscard}>×</button>
+            <button
+              className="btn btn-text btn-sm card-discard-btn"
+              onClick={handleDiscard}
+              title="Descartar"
+            >
+              ×
+            </button>
           )}
         </div>
       )}

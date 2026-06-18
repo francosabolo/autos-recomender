@@ -45,7 +45,11 @@ export function ListingsPane({ board, externalFilters, onUpdate, onAskAdvisor }:
     if (statusFilter === 'contacted' && l.status !== 'contacted') return false
     if (statusFilter === 'all' && l.status === 'discarded') return false
 
-    // External filters (price, km, year, trans)
+    // External filters (brand, price, km, year, trans)
+    if (f?.brand) {
+      const b = (l.brand || (l as any).marca || '').toLowerCase()
+      if (b !== f.brand.toLowerCase()) return false
+    }
     const p = l.precio ?? l.price ?? 0
     if (priceMinN !== null && p && p < priceMinN) return false
     if (priceMaxN !== null && p && p > priceMaxN) return false

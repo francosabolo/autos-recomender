@@ -6,10 +6,11 @@ export interface FilterState {
   kmMax: string
   yearMin: string
   trans: 'all' | 'auto' | 'manual'
+  brand: string
 }
 
 export const DEFAULT_FILTERS: FilterState = {
-  priceMin: '', priceMax: '', kmMax: '', yearMin: '', trans: 'all'
+  priceMin: '', priceMax: '', kmMax: '', yearMin: '', trans: 'all', brand: ''
 }
 
 interface FilterSidebarProps {
@@ -31,7 +32,7 @@ export function FilterSidebar({
   const hasFilters = !!(
     filters.priceMin || filters.priceMax ||
     filters.kmMax || filters.yearMin ||
-    filters.trans !== 'all'
+    filters.trans !== 'all' || filters.brand
   )
 
   function set(key: keyof FilterState, value: string) {

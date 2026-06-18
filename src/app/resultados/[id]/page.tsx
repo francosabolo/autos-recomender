@@ -126,6 +126,19 @@ export default function ResultadosPage({ params }: Props) {
   const shortlistedCount = listings.filter(l => l.shortlisted).length
   const hasNew = (board.new_count || 0) > 0 || listings.some(l => l.is_new)
 
+  // Brand pills — count per brand across non-discarded listings
+  const brandCounts = listings
+    .filter(l => l.status !== 'discarded')
+    .reduce<Record<string, number>>((acc, l) => {
+      const b = (l.brand || (l as any).marca || '').trim()
+      if (b) acc[b] = (acc[b] || 0) + 1
+      return acc
+    }, {})
+  const brandPills = Object.entries(brandCounts)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 8)
+  const showBrandPills = brandPills.length > 1
+
   // Compute filtered count for sidebar display
   function parseM(val: string) {
     if (!val) return null
@@ -139,6 +152,10 @@ export default function ResultadosPage({ params }: Props) {
   const yearMinN = filters.yearMin ? parseInt(filters.yearMin, 10) : null
   const filteredCount = listings.filter(l => {
     if (l.status === 'discarded') return false
+    if (filters.brand) {
+      const b = (l.brand || (l as any).marca || '').toLowerCase()
+      if (b !== filters.brand.toLowerCase()) return false
+    }
     const p = l.precio ?? l.price ?? 0
     if (priceMinN !== null && p && p < priceMinN) return false
     if (priceMaxN !== null && p && p > priceMaxN) return false
@@ -154,8 +171,8 @@ export default function ResultadosPage({ params }: Props) {
     return true
   }).length
 
-  const hasActiveFilters = !!(priceMinN || priceMaxN || kmMaxN || yearMinN || filters.trans !== 'all')
-  const activeFilterCount = [priceMinN, priceMaxN, kmMaxN, yearMinN, filters.trans !== 'all' ? 1 : null].filter(Boolean).length
+  const hasActiveFilters = !!(priceMinN || priceMaxN || kmMaxN || yearMinN || filters.trans !== 'all' || filters.brand)
+  const activeFilterCount = [priceMinN, priceMaxN, kmMaxN, yearMinN, filters.trans !== 'all' ? 1 : null, filters.brand || null].filter(Boolean).length
 
   return (
     <>
@@ -229,6 +246,27 @@ export default function ResultadosPage({ params }: Props) {
               </Link>
             )}
           </div>
+
+          {/* Brand pills */}
+          {showBrandPills && (
+            <div className="brand-pills">
+              <button
+                className={`brand-pill${!filters.brand ? ' active' : ''}`}
+                onClick={() => setFilters(f => ({ ...f, brand: '' }))}
+              >
+                Todos ({listings.filter(l => l.status !== 'discarded').length})
+              </button>
+              {brandPills.map(([brand, count]) => (
+                <button
+                  key={brand}
+                  className={`brand-pill${filters.brand === brand ? ' active' : ''}`}
+                  onClick={() => setFilters(f => ({ ...f, brand: f.brand === brand ? '' : brand }))}
+                >
+                  {brand} ({count})
+                </button>
+              ))}
+            </div>
+          )}
 
           {/* Listings */}
           <ListingsPane

@@ -83,6 +83,7 @@ export interface BoardListing extends Listing {
   precio_anterior?: number
   board_id?: string
   board_name?: string
+  features?: string[]
 }
 
 export interface SearchFilters {

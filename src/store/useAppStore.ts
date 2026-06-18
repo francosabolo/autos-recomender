@@ -80,7 +80,8 @@ export const MOCK_LISTINGS: BoardListing[] = [
     status: 'saved', notes: '', is_new: true, shortlisted: false, checklist: {},
     recomendado: true, _mercado: 'barato',
     titulo: 'Toyota Corolla XEI 2017', precio: 14500000, moneda: 'ARS',
-    año: 2017, kilometros: 68000, ubicacion: 'Buenos Aires', fuente: 'MercadoLibre'
+    año: 2017, kilometros: 68000, ubicacion: 'Buenos Aires', fuente: 'MercadoLibre',
+    features: ['ABS', 'Airbags', 'ESP', 'A/C', 'Bluetooth', 'Crucero'],
   },
   {
     id: 'l2', source: 'kavak', source_listing_id: '456', title: 'Toyota Corolla SE-G 2018 Full',
@@ -90,7 +91,8 @@ export const MOCK_LISTINGS: BoardListing[] = [
     status: 'saved', notes: '', is_new: false, shortlisted: true, checklist: {},
     recomendado: true, _mercado: 'normal',
     titulo: 'Toyota Corolla SE-G 2018 Full', precio: 16200000, moneda: 'ARS',
-    año: 2018, kilometros: 45000, ubicacion: 'Córdoba', fuente: 'Kavak'
+    año: 2018, kilometros: 45000, ubicacion: 'Córdoba', fuente: 'Kavak',
+    features: ['ABS', 'Airbags', 'ESP', 'Climatizador', 'Android Auto', 'CarPlay', 'Cámara', 'Sensores'],
   },
   {
     id: 'l3', source: 'mercadolibre', source_listing_id: '789', title: 'Toyota Corolla 2016 Manual',
@@ -100,7 +102,8 @@ export const MOCK_LISTINGS: BoardListing[] = [
     status: 'contacted', notes: 'Hablé con el dueño, service al día', is_new: false, shortlisted: false, checklist: {},
     _mercado: 'barato',
     titulo: 'Toyota Corolla 2016 Manual', precio: 12800000, moneda: 'ARS',
-    año: 2016, kilometros: 92000, ubicacion: 'Rosario', fuente: 'MercadoLibre'
+    año: 2016, kilometros: 92000, ubicacion: 'Rosario', fuente: 'MercadoLibre',
+    features: ['ABS', 'Airbags', 'A/C', 'Bluetooth'],
   }
 ]
 

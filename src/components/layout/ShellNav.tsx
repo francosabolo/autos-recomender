@@ -15,11 +15,13 @@ export function ShellNav() {
 
   return (
     <nav className="shell-nav">
-      <div className="shell-nav-logo">
+      {/* Logo */}
+      <Link href="/" className="shell-nav-logo">
         <div className="shell-nav-logo-mark">G</div>
         <span className="shell-nav-logo-name">El Garaje</span>
-      </div>
+      </Link>
 
+      {/* Nav links */}
       <div className="shell-nav-links">
         {NAV_ITEMS.map((item) => {
           const isActive = item.exact
@@ -31,24 +33,22 @@ export function ShellNav() {
               href={item.href}
               className={`shell-nav-item ${isActive ? 'active' : ''}`}
             >
-              <item.icon size={16} />
+              <item.icon size={15} />
               {item.label}
             </Link>
           )
         })}
       </div>
 
-      {mockMode && (
-        <div style={{ padding: '8px 16px' }}>
-          <div style={{ background: 'rgba(255,237,0,0.1)', border: '1px solid rgba(255,237,0,0.3)', padding: '6px 10px', fontSize: 11, color: '#ffed00', fontWeight: 700, textAlign: 'center', letterSpacing: '0.04em' }}>
-            MODO DEMO
-          </div>
-        </div>
-      )}
-
+      {/* Right side */}
       <div className="shell-nav-footer">
+        {mockMode && (
+          <span style={{ fontSize: 10, fontWeight: 800, color: '#ffed00', letterSpacing: '0.08em', opacity: 0.7 }}>
+            DEMO
+          </span>
+        )}
         <button className="shell-nav-advisor-btn btn" onClick={() => openAdvisor()}>
-          <SparkIcon size={14} />
+          <SparkIcon size={13} />
           Asesor IA
         </button>
       </div>
