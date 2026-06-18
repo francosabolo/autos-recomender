@@ -618,6 +618,24 @@ input, textarea, select { font: inherit; }
   letter-spacing: 0.04em;
 }
 
+/* ─── Feature seals ──────────────────────────────────────────────────────── */
+.card-seals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 2px;
+}
+.card-seal {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 2px;
+  white-space: nowrap;
+  line-height: 1.5;
+}
+
 .card-actions {
   display: flex;
   align-items: center;

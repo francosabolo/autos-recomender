@@ -1,0 +1,557 @@
+{
+  "toyota": {
+    "corolla": {
+      "generations": [
+        {
+          "years": [2008, 2013],
+          "base": ["ABS", "Airbags x4", "A/C"],
+          "trims": {
+            "xei":   ["ABS", "Airbags x6", "ESP", "A/C", "Crucero", "Bluetooth"],
+            "seg":   ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Crucero", "Bluetooth"],
+            "full":  ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Crucero", "Bluetooth", "Techo solar"]
+          }
+        },
+        {
+          "years": [2014, 2019],
+          "base": ["ABS", "Airbags x4", "ESP", "A/C"],
+          "trims": {
+            "xei":   ["ABS", "Airbags x6", "ESP", "A/C", "Crucero", "Bluetooth"],
+            "seg":   ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Crucero", "Bluetooth", "Cámara"],
+            "full":  ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Crucero", "Bluetooth", "Cámara", "Techo solar"],
+            "le":    ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+            "xls":   ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Crucero", "Bluetooth", "Cámara"]
+          }
+        },
+        {
+          "years": [2020, 2099],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "xei":   ["ABS", "Airbags x6", "ESP", "A/C", "Crucero", "Bluetooth", "Android Auto", "CarPlay"],
+            "seg":   ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Crucero", "Android Auto", "CarPlay", "Cámara", "Sensores"],
+            "full":  ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Crucero", "Android Auto", "CarPlay", "Cámara 360°", "Sensores", "Keyless", "ADAS"]
+          }
+        }
+      ]
+    },
+    "etios": {
+      "generations": [
+        {
+          "years": [2012, 2022],
+          "base": ["ABS", "Airbags x2", "A/C"],
+          "trims": {
+            "x":    ["ABS", "Airbags x2", "A/C"],
+            "xs":   ["ABS", "Airbags x2", "A/C", "Bluetooth"],
+            "xls":  ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Crucero"]
+          }
+        }
+      ]
+    },
+    "hilux": {
+      "generations": [
+        {
+          "years": [2005, 2015],
+          "base": ["ABS", "Airbags x2", "A/C"],
+          "trims": {
+            "dx":   ["ABS", "Airbags x2", "A/C"],
+            "sr":   ["ABS", "Airbags x2", "A/C", "Bluetooth"],
+            "srv":  ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Cuero"],
+            "srx":  ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Cámara"]
+          }
+        },
+        {
+          "years": [2016, 2099],
+          "base": ["ABS", "Airbags x2", "ESP", "A/C"],
+          "trims": {
+            "dx":   ["ABS", "Airbags x2", "ESP", "A/C"],
+            "sr":   ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+            "srv":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Cuero", "Cámara"],
+            "srx":  ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Bluetooth", "Cámara", "Sensores", "Android Auto", "CarPlay"]
+          }
+        }
+      ]
+    },
+    "rav4": {
+      "generations": [
+        {
+          "years": [2018, 2099],
+          "base": ["ABS", "Airbags x8", "ESP", "A/C", "Bluetooth", "Cámara"],
+          "trims": {
+            "vx":     ["ABS", "Airbags x8", "ESP", "A/C", "Bluetooth", "Cámara"],
+            "safety": ["ABS", "Airbags x8", "ESP", "Climatizador", "Android Auto", "CarPlay", "Cámara", "Sensores", "ADAS", "Crucero adaptativo"]
+          }
+        }
+      ]
+    }
+  },
+
+  "volkswagen": {
+    "gol": {
+      "generations": [
+        {
+          "years": [2008, 2012],
+          "base": ["ABS", "Airbags x2", "A/C"],
+          "trims": {
+            "trend":      ["ABS", "Airbags x2", "A/C"],
+            "comfortline":["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+            "highline":   ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Cuero"],
+            "power":      ["ABS", "Airbags x4", "A/C", "Bluetooth"]
+          }
+        },
+        {
+          "years": [2013, 2099],
+          "base": ["ABS", "Airbags x2", "ESP", "A/C"],
+          "trims": {
+            "trendline":  ["ABS", "Airbags x2", "ESP", "A/C"],
+            "comfortline":["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+            "highline":   ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Cuero", "Sensores"]
+          }
+        }
+      ]
+    },
+    "polo": {
+      "generations": [
+        {
+          "years": [2009, 2017],
+          "base": ["ABS", "Airbags x2", "A/C"],
+          "trims": {
+            "trendline":  ["ABS", "Airbags x2", "A/C"],
+            "comfortline":["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+            "highline":   ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Cuero"]
+          }
+        },
+        {
+          "years": [2018, 2099],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "trendline":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+            "comfortline":["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Sensores", "Cámara"],
+            "highline":   ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Android Auto", "CarPlay", "Sensores", "Cámara", "Keyless"],
+            "gts":        ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Android Auto", "CarPlay", "Sensores", "Cámara", "Keyless", "Cuero", "ADAS"]
+          }
+        }
+      ]
+    },
+    "vento": {
+      "generations": [
+        {
+          "years": [2011, 2099],
+          "base": ["ABS", "Airbags x4", "ESP", "A/C"],
+          "trims": {
+            "startline":  ["ABS", "Airbags x4", "ESP", "A/C"],
+            "trendline":  ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+            "comfortline":["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Sensores"],
+            "highline":   ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Cuero", "Sensores", "Cámara"]
+          }
+        }
+      ]
+    },
+    "golf": {
+      "generations": [
+        {
+          "years": [2013, 2020],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C"],
+          "trims": {
+            "trendline":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+            "comfortline":["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Sensores"],
+            "highline":   ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Sensores", "Cámara", "Cuero"],
+            "gti":        ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Sensores", "Cámara", "Cuero", "Techo solar"],
+            "r":          ["ABS", "Airbags x8", "ESP", "Climatizador", "Bluetooth", "Sensores", "Cámara", "Cuero", "4Motion"]
+          }
+        }
+      ]
+    },
+    "amarok": {
+      "generations": [
+        {
+          "years": [2010, 2022],
+          "base": ["ABS", "Airbags x4", "ESP", "A/C"],
+          "trims": {
+            "trendline":  ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+            "comfortline":["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Cuero"],
+            "highline":   ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Cámara", "4Motion"],
+            "extreme":    ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Cámara", "4Motion", "Sensores"],
+            "v6":         ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Cámara", "4Motion", "Sensores", "Android Auto", "CarPlay"]
+          }
+        }
+      ]
+    }
+  },
+
+  "honda": {
+    "civic": {
+      "generations": [
+        {
+          "years": [2012, 2015],
+          "base": ["ABS", "Airbags x4", "A/C"],
+          "trims": {
+            "lx":  ["ABS", "Airbags x4", "A/C"],
+            "ex":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Techo solar"],
+            "exl": ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Techo solar"]
+          }
+        },
+        {
+          "years": [2016, 2021],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "lx":      ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+            "ex":      ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Sensores", "Cámara", "Android Auto", "CarPlay"],
+            "exl":     ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Sensores", "Cámara", "Android Auto", "CarPlay", "Techo solar"],
+            "sport":   ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay", "Cámara"],
+            "touring": ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores", "ADAS", "Keyless"]
+          }
+        }
+      ]
+    },
+    "fit": {
+      "generations": [
+        {
+          "years": [2009, 2014],
+          "base": ["ABS", "Airbags x2", "A/C"],
+          "trims": {
+            "lx":  ["ABS", "Airbags x2", "A/C"],
+            "ex":  ["ABS", "Airbags x4", "A/C", "Bluetooth"],
+            "exl": ["ABS", "Airbags x6", "A/C", "Bluetooth", "Cuero", "Techo solar"]
+          }
+        },
+        {
+          "years": [2015, 2021],
+          "base": ["ABS", "Airbags x4", "ESP", "A/C"],
+          "trims": {
+            "lx":  ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+            "ex":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Cámara"],
+            "exl": ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Cámara", "Techo solar"]
+          }
+        }
+      ]
+    },
+    "hrv": {
+      "generations": [
+        {
+          "years": [2015, 2021],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "lx":      ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+            "ex":      ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Cámara"],
+            "exl":     ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Cámara", "Sensores", "Techo solar"],
+            "touring": ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores", "Techo solar", "Keyless"]
+          }
+        }
+      ]
+    }
+  },
+
+  "chevrolet": {
+    "cruze": {
+      "generations": [
+        {
+          "years": [2011, 2016],
+          "base": ["ABS", "Airbags x4", "ESP", "A/C"],
+          "trims": {
+            "ls":   ["ABS", "Airbags x4", "ESP", "A/C"],
+            "lt":   ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+            "ltz":  ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Bluetooth", "Sensores"],
+            "ltz+": ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Bluetooth", "Sensores", "Techo solar"]
+          }
+        },
+        {
+          "years": [2017, 2099],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "ls":     ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+            "lt":     ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay"],
+            "ltz":    ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores"],
+            "premier":["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores", "Keyless", "ADAS"]
+          }
+        }
+      ]
+    },
+    "onix": {
+      "generations": [
+        {
+          "years": [2013, 2019],
+          "base": ["ABS", "Airbags x2", "ESP", "A/C"],
+          "trims": {
+            "joy":  ["ABS", "Airbags x2", "ESP", "A/C"],
+            "lt":   ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+            "ltz":  ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores"]
+          }
+        },
+        {
+          "years": [2020, 2099],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "joy":    ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+            "lt":     ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay"],
+            "ltz":    ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay", "Cámara"],
+            "premier":["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores", "ADAS"]
+          }
+        }
+      ]
+    }
+  },
+
+  "ford": {
+    "focus": {
+      "generations": [
+        {
+          "years": [2011, 2019],
+          "base": ["ABS", "Airbags x4", "ESP", "A/C"],
+          "trims": {
+            "s":        ["ABS", "Airbags x4", "ESP", "A/C"],
+            "se":       ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+            "se plus":  ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores"],
+            "titanium": ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Sensores", "Cámara", "Techo solar"],
+            "st":       ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Sensores", "Techo solar"]
+          }
+        }
+      ]
+    },
+    "ka": {
+      "generations": [
+        {
+          "years": [2014, 2022],
+          "base": ["ABS", "Airbags x2", "ESP", "A/C"],
+          "trims": {
+            "s":         ["ABS", "Airbags x2", "ESP", "A/C"],
+            "se":        ["ABS", "Airbags x2", "ESP", "A/C", "Bluetooth"],
+            "sel":       ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores"],
+            "sel plus":  ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores", "Android Auto", "CarPlay"],
+            "se plus":   ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores", "Android Auto", "CarPlay"],
+            "freestyle": ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores"]
+          }
+        }
+      ]
+    },
+    "ranger": {
+      "generations": [
+        {
+          "years": [2013, 2022],
+          "base": ["ABS", "Airbags x2", "A/C"],
+          "trims": {
+            "xl":      ["ABS", "Airbags x2", "A/C"],
+            "xls":     ["ABS", "Airbags x2", "ESP", "A/C", "Bluetooth"],
+            "xlt":     ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Cuero"],
+            "limited": ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Cámara", "Sensores", "Android Auto", "CarPlay"]
+          }
+        }
+      ]
+    }
+  },
+
+  "renault": {
+    "sandero": {
+      "generations": [
+        {
+          "years": [2012, 2099],
+          "base": ["ABS", "Airbags x2", "A/C"],
+          "trims": {
+            "authentique": ["ABS", "Airbags x2", "A/C"],
+            "expression":  ["ABS", "Airbags x2", "A/C", "Bluetooth"],
+            "privilege":   ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores"],
+            "stepway":     ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores"],
+            "stepway privilege": ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores", "Cámara"]
+          }
+        }
+      ]
+    },
+    "logan": {
+      "generations": [
+        {
+          "years": [2012, 2099],
+          "base": ["ABS", "Airbags x2", "A/C"],
+          "trims": {
+            "expression": ["ABS", "Airbags x2", "A/C", "Bluetooth"],
+            "privilege":  ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores"]
+          }
+        }
+      ]
+    },
+    "duster": {
+      "generations": [
+        {
+          "years": [2012, 2099],
+          "base": ["ABS", "Airbags x2", "A/C"],
+          "trims": {
+            "expression":  ["ABS", "Airbags x2", "A/C", "Bluetooth"],
+            "privilege":   ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores"],
+            "iconic":      ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores"]
+          }
+        }
+      ]
+    }
+  },
+
+  "fiat": {
+    "cronos": {
+      "generations": [
+        {
+          "years": [2018, 2099],
+          "base": ["ABS", "Airbags x2", "ESP", "A/C"],
+          "trims": {
+            "like":      ["ABS", "Airbags x2", "ESP", "A/C"],
+            "drive":     ["ABS", "Airbags x2", "ESP", "A/C", "Bluetooth"],
+            "precision": ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay", "Sensores", "Cámara"]
+          }
+        }
+      ]
+    },
+    "pulse": {
+      "generations": [
+        {
+          "years": [2021, 2099],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "drive":    ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay"],
+            "audace":   ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores"],
+            "impetus":  ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores", "Keyless", "ADAS"]
+          }
+        }
+      ]
+    },
+    "argo": {
+      "generations": [
+        {
+          "years": [2017, 2099],
+          "base": ["ABS", "Airbags x2", "ESP", "A/C"],
+          "trims": {
+            "drive":    ["ABS", "Airbags x2", "ESP", "A/C", "Bluetooth"],
+            "precision":["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay"],
+            "trekking": ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores"]
+          }
+        }
+      ]
+    }
+  },
+
+  "peugeot": {
+    "208": {
+      "generations": [
+        {
+          "years": [2012, 2019],
+          "base": ["ABS", "Airbags x4", "ESP", "A/C"],
+          "trims": {
+            "active":   ["ABS", "Airbags x4", "ESP", "A/C"],
+            "allure":   ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Sensores"],
+            "gt line":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Sensores", "Techo solar"],
+            "gt":       ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Sensores", "Techo solar"]
+          }
+        },
+        {
+          "years": [2020, 2099],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "active":   ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+            "allure":   ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay", "Cámara"],
+            "gt":       ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores", "ADAS"]
+          }
+        }
+      ]
+    },
+    "2008": {
+      "generations": [
+        {
+          "years": [2014, 2019],
+          "base": ["ABS", "Airbags x4", "ESP", "A/C"],
+          "trims": {
+            "active":  ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+            "allure":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Sensores", "Techo solar"],
+            "gt line": ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Sensores", "Techo solar", "Cámara"]
+          }
+        },
+        {
+          "years": [2020, 2099],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "active":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay"],
+            "allure":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores"],
+            "gt":      ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores", "ADAS", "Keyless"]
+          }
+        }
+      ]
+    }
+  },
+
+  "jeep": {
+    "renegade": {
+      "generations": [
+        {
+          "years": [2015, 2099],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "sport":      ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+            "longitude":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Sensores", "Cámara", "Android Auto", "CarPlay"],
+            "trailhawk":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Sensores", "Cámara", "Android Auto", "CarPlay", "4x4"],
+            "limited":    ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Sensores", "Cámara", "Android Auto", "CarPlay", "Techo solar", "Keyless"]
+          }
+        }
+      ]
+    },
+    "compass": {
+      "generations": [
+        {
+          "years": [2017, 2099],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "sport":     ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+            "longitude": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Sensores", "Cámara", "Android Auto", "CarPlay"],
+            "trailhawk": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Sensores", "Cámara", "Android Auto", "CarPlay", "4x4"],
+            "limited":   ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Bluetooth", "Sensores", "Cámara", "Android Auto", "CarPlay", "Techo solar", "Keyless", "ADAS"]
+          }
+        }
+      ]
+    }
+  },
+
+  "hyundai": {
+    "tucson": {
+      "generations": [
+        {
+          "years": [2016, 2020],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "gls":     ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Cámara"],
+            "limited": ["ABS", "Airbags x6", "ESP", "Climatizador", "Cuero", "Bluetooth", "Cámara", "Sensores", "Techo solar"]
+          }
+        },
+        {
+          "years": [2021, 2099],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Cámara"],
+          "trims": {
+            "comfort":  ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay", "Cámara"],
+            "premium":  ["ABS", "Airbags x6", "ESP", "Climatizador", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores", "ADAS"],
+            "limited":  ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Bluetooth", "Android Auto", "CarPlay", "Cámara 360°", "Sensores", "ADAS", "Techo solar", "Keyless"]
+          }
+        }
+      ]
+    },
+    "creta": {
+      "generations": [
+        {
+          "years": [2017, 2099],
+          "base": ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "comfort":  ["ABS", "Airbags x4", "ESP", "A/C", "Bluetooth", "Cámara"],
+            "limited":  ["ABS", "Airbags x4", "ESP", "Climatizador", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores"]
+          }
+        }
+      ]
+    }
+  },
+
+  "kia": {
+    "sportage": {
+      "generations": [
+        {
+          "years": [2016, 2021],
+          "base": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+          "trims": {
+            "lx":      ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth"],
+            "ex":      ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Cámara", "Sensores"],
+            "sx":      ["ABS", "Airbags x8", "ESP", "Climatizador", "Cuero", "Bluetooth", "Cámara", "Sensores", "Techo solar", "Keyless"],
+            "ex plus": ["ABS", "Airbags x6", "ESP", "A/C", "Bluetooth", "Android Auto", "CarPlay", "Cámara", "Sensores"]
+          }
+        }
+      ]
+    }
+  }
+}

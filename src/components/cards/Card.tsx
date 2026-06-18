@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { useAppStore } from '@/store/useAppStore'
 import type { BoardListing } from '@/types'
+import { lookupFeatures, FEATURE_STYLES } from '@/lib/catalog/lookup'
 
 const BRAND_PALETTE: Record<string, { bg: string; fg: string }> = {
   'Toyota':      { bg: '#EEF2FF', fg: '#4F6EF7' },
@@ -94,6 +95,11 @@ export function Card({ listing, showBoardBadge, onSave, onContact, onDiscard, on
   const mercadoBadgeClass = _mercado === 'barato' ? 'badge-cheap' : _mercado === 'caro' ? 'badge-pricey' : ''
 
   const effectiveStatus = actionDone || status
+
+  const featureSeals = lookupFeatures({
+    brand, model, year, año: (listing as any).año, title, titulo,
+    features: (listing as any).features,
+  })
 
   return (
     <div
@@ -190,6 +196,21 @@ export function Card({ listing, showBoardBadge, onSave, onContact, onDiscard, on
             {mercadoLabel && (
               <span className={`badge ${mercadoBadgeClass}`}>{mercadoLabel}</span>
             )}
+          </div>
+        )}
+
+        {/* Feature seals */}
+        {!compact && featureSeals.length > 0 && (
+          <div className="card-seals">
+            {featureSeals.map(s => (
+              <span
+                key={s.label}
+                className="card-seal"
+                style={{ background: FEATURE_STYLES[s.category].bg, color: FEATURE_STYLES[s.category].color }}
+              >
+                {s.label}
+              </span>
+            ))}
           </div>
         )}
 
